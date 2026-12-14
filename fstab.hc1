@@ -10,12 +10,21 @@ UUID=1e61b894-3f05-46d4-9b2e-6940ce80953b /media/data ext4 defaults 0 2
 #UUID=E76BB210-7547-B949-B2C7-4172257A11E8  /home/utylee/media/8001  ext4  defaults,noatime,nofail,x-systemd.automount,x-systemd.device-timeout=60  0  2
 
 # HDD
-UUID=e099d6c5-cd17-4bec-80dd-aac4542cb5c7 /home/utylee/media/4001 ext4 defaults,nofail,x-systemd.device-timeout=18 0 0
-UUID=592a919c-7874-4ea1-90d4-e47aa26b0d60 /home/utylee/media/8001 ext4 defaults,nofail,x-systemd.device-timeout=18 0 0
+#UUID=e099d6c5-cd17-4bec-80dd-aac4542cb5c7 /home/utylee/media/4001 ext4 defaults,nofail,x-systemd.device-timeout=18 0 0
+#UUID=592a919c-7874-4ea1-90d4-e47aa26b0d60 /home/utylee/media/8001 ext4 defaults,nofail,x-systemd.device-timeout=18 0 0
 
-//127.0.0.1/_share_mac  /home/utylee/media/_share_mac  cifs port=1445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300  0  0
+//192.168.1.107/_share_mac  /home/utylee/media/_share_mac  cifs port=445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300,x-systemd.mount-timeout=5s  0  0
+# //127.0.0.1/_share_mac  /home/utylee/media/_share_mac  cifs port=1445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300  0  0
+
+//192.168.1.107/utylee  /home/utylee/media/107  cifs port=445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300,x-systemd.mount-timeout=5s  0  0
+# //127.0.0.1/utylee  /home/utylee/media/107  cifs port=1445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300  0  0
+
+//10.8.0.5/_share_mac2  /home/utylee/media/_share_mac2  cifs port=445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0666,dir_mode=0755,noperm,nobrl,sec=ntlmssp,iocharset=utf8,_netdev,nofail,x-systemd.automount,x-systemd.idle-timeout=300,,x-systemd.mount-timeout=5s  0  0
+# //127.0.0.1/_share_mac2  /home/utylee/media/_share_mac2  cifs port=1446,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0666,dir_mode=0755,noperm,nobrl,sec=ntlmssp,iocharset=utf8,_netdev,nofail,x-systemd.automount,x-systemd.idle-timeout=300  0  0
+
+//10.8.0.5/utylee  /home/utylee/media/108  cifs port=445,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300,x-systemd.mount-timeout=5s  0  0
+# //127.0.0.1/utylee  /home/utylee/media/108  cifs port=1446,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300  0  0
 
 
-//127.0.0.1/_share_mac2  /home/utylee/media/_share_mac2  cifs port=1446,username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300  0  0
-
+//192.168.1.122/8001  /home/utylee/media/8001  cifs username=utylee,password=sksmsqnwk11,vers=3.0,uid=1000,gid=1000,file_mode=0644,dir_mode=0755,sec=ntlmssp,iocharset=utf8,serverino,nounix,_netdev,nofail,soft,x-systemd.automount,x-systemd.idle-timeout=300,x-systemd.mount-timeout=5s  0  0
 
