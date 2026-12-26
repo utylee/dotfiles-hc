@@ -57,7 +57,9 @@ upstream wsl2 {
 # }
 
 server {
-	server_name utylee.duckdns.org;
+	server_name utylee.mywire.org;
+	# server_name utylee.duckdns.org;
+
 	# server_name _;
 	# server_name localhost;
 	# server_name 192.168.1.202;
@@ -73,14 +75,32 @@ server {
 	#access_log  logs/host.access.log  main;
 
 	location / {
-		# /usr/share/nginx/html 이 가리키는 위치입니다
-		# 현재 media/.../bookmark 를 링크해놓았습니다
-		root   html;
-
-		# 하위 파일을 자동으로 html로 리스팅해주는 방법인 것 같습니다
+		root /home/utylee/media/8001/99-data/10-bookmarks;
 		autoindex on;
-		#index  index.html index.htm;
+		autoindex_exact_size off;
+		autoindex_localtime on;
+		charset off;
+		# charset utf-8;
 	}
+
+	# 루트 페이지 한글깨짐 방지용 
+	location = / {
+		root /home/utylee/media/8001/99-data/10-bookmarks;
+		autoindex on;
+		autoindex_exact_size off;
+		autoindex_localtime on;
+		charset utf-8;
+	}
+
+	#location / {
+	#	# /usr/share/nginx/html 이 가리키는 위치입니다
+	#	# 현재 media/.../bookmark 를 링크해놓았습니다
+	#	root   html;
+
+	#	# 하위 파일을 자동으로 html로 리스팅해주는 방법인 것 같습니다
+	#	autoindex on;
+	#	#index  index.html index.htm;
+	#}
 
 	error_page  404              /404.html;
 
@@ -147,7 +167,9 @@ server {
 		proxy_read_timeout 1800;
 
 		#proxy_pass http://wsl2/mympd;
-		proxy_pass http://192.168.1.201:88/;
+		# proxy_pass http://192.168.1.201:88/;
+		# proxy_pass http://192.168.1.201:88/;
+		proxy_pass http://192.168.1.204:8081/;
 		# proxy_redirect / /mympd;
 	}
 
